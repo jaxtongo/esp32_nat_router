@@ -11,7 +11,7 @@ endif()
 
 list(APPEND main_priv_requires espressif__mdns)
 
-idf_component_register(SRCS "esp32_nat_router.c"
+idf_component_register(SRCS "esp32_nat_router.c" "cyd_display.c"
                             "portmap.c"
                             "dhcp_manager.c"
                             "vpn_manager.c"
